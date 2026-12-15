@@ -1,0 +1,58 @@
+export const team = [
+  {
+    slug: "devanshi-vadiya",
+    name: "Devanshi Vadiya",
+    role: "Frontend Developer",
+    department: "Engineering",
+    bio: "Builds responsive and user-friendly web applications.",
+  },
+  {
+    slug: "rahul-sharma",
+    name: "Rahul Sharma",
+    role: "Backend Developer",
+    department: "Engineering",
+    bio: "Works on APIs, databases, and server-side systems.",
+  },
+  {
+    slug: "priya-patel",
+    name: "Priya Patel",
+    role: "UI/UX Designer",
+    department: "Design",
+    bio: "Creates simple and intuitive user experiences.",
+  },
+  {
+    slug: "arjun-mehta",
+    name: "Arjun Mehta",
+    role: "Product Manager",
+    department: "Product",
+    bio: "Coordinates product planning and development.",
+  },
+  {
+    slug: "neha-desai",
+    name: "Neha Desai",
+    role: "Frontend Developer",
+    department: "Engineering",
+    bio: "Develops accessible and interactive interfaces.",
+  },
+  {
+    slug: "karan-joshi",
+    name: "Karan Joshi",
+    role: "Graphic Designer",
+    department: "Design",
+    bio: "Designs visual assets and brand experiences.",
+  },
+  {
+    slug: "isha-shah",
+    name: "Isha Shah",
+    role: "Marketing Specialist",
+    department: "Marketing",
+    bio: "Plans campaigns and manages digital marketing.",
+  },
+  {
+    slug: "manav-trivedi",
+    name: "Manav Trivedi",
+    role: "Data Analyst",
+    department: "Analytics",
+    bio: "Turns data into useful business insights.",
+  },
+];
